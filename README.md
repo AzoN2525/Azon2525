@@ -42,7 +42,7 @@ Licenciei-me em Engenharia Informática na Universidade de Aveiro e estou a esta
 
 ## 📫 Contacto
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-azon.dev-0d7f78?style=flat-square)](https://azon.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-azon.dev-0d7f78?style=flat-square)](https://azonportfolio.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diogo-oliveira-0b834226a)
 [![Email](https://img.shields.io/badge/Email-diogoliveira1510%40gmail.com-darkgreen?style=flat-square&logo=gmail&logoColor=white)](mailto:diogoliveira1510@gmail.com)
 
