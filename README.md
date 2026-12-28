@@ -5,7 +5,7 @@
 
 <sub>**Português** · [English](README.en.md)</sub>
 
-### Olá, sou o Diogo
+### Olá, sou o Diogo.
 
 Developer full-stack em Viseu. Quase toda a gente me trata por **azon**. Licenciei-me em Engenharia Informática na Universidade de Aveiro e estou a estagiar na **CloudSymbiosis**, uma empresa de IT Consulting.
 
