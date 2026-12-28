@@ -1,0 +1,39 @@
+name: Contribution strip
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/contrib/**', '.github/workflows/contrib.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contrib
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # CONTRIB_TOKEN (optional, a personal token) also counts private contributions;
+      # without it the strip shows public ones only.
+      - run: node .github/contrib/build.mjs dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.CONTRIB_TOKEN || github.token }}
+      - name: Publish to the output branch
+        working-directory: dist
+        run: |
+          git init -q -b output
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add .
+          git commit -q -m "Contribution strip $(date -u +%F)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" output

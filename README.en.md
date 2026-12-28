@@ -29,13 +29,20 @@ My portfolio, with a case study for each project.
 
 ---
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AzoN2525/Azon2525/output/contrib-dark-en.svg">
+  <img src="https://raw.githubusercontent.com/AzoN2525/Azon2525/output/contrib-light-en.svg" alt="GitHub contributions in the last year" width="100%">
+</picture>
+
+---
+
 ### Stack
 
-![Python](https://img.shields.io/badge/Python-1E1E24?style=flat-square&logo=python&logoColor=FFF8F0) ![Java](https://img.shields.io/badge/Java-1E1E24?style=flat-square&logo=openjdk&logoColor=FFF8F0) ![TypeScript](https://img.shields.io/badge/TypeScript-1E1E24?style=flat-square&logo=typescript&logoColor=FFF8F0) ![JavaScript](https://img.shields.io/badge/JavaScript-1E1E24?style=flat-square&logo=javascript&logoColor=FFF8F0)
-![React](https://img.shields.io/badge/React-1E1E24?style=flat-square&logo=react&logoColor=FFF8F0) ![Next.js](https://img.shields.io/badge/Next.js-1E1E24?style=flat-square&logo=nextdotjs&logoColor=FFF8F0) ![Astro](https://img.shields.io/badge/Astro-1E1E24?style=flat-square&logo=astro&logoColor=FFF8F0)
-![FastAPI](https://img.shields.io/badge/FastAPI-1E1E24?style=flat-square&logo=fastapi&logoColor=FFF8F0) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-1E1E24?style=flat-square&logo=rabbitmq&logoColor=FFF8F0)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E1E24?style=flat-square&logo=postgresql&logoColor=FFF8F0) ![MongoDB](https://img.shields.io/badge/MongoDB-1E1E24?style=flat-square&logo=mongodb&logoColor=FFF8F0) ![Cassandra](https://img.shields.io/badge/Cassandra-1E1E24?style=flat-square&logo=apachecassandra&logoColor=FFF8F0) ![Redis](https://img.shields.io/badge/Redis-1E1E24?style=flat-square&logo=redis&logoColor=FFF8F0)
-![Docker](https://img.shields.io/badge/Docker-1E1E24?style=flat-square&logo=docker&logoColor=FFF8F0) ![Cloudflare](https://img.shields.io/badge/Cloudflare-1E1E24?style=flat-square&logo=cloudflare&logoColor=FFF8F0) ![Git](https://img.shields.io/badge/Git-1E1E24?style=flat-square&logo=git&logoColor=FFF8F0)
+![Python](https://img.shields.io/badge/Python-1E1E24?style=flat-square&logo=python&logoColor=FFD43B) ![Java](https://img.shields.io/badge/Java-1E1E24?style=flat-square&logo=openjdk&logoColor=ED8B00) ![TypeScript](https://img.shields.io/badge/TypeScript-1E1E24?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-1E1E24?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-1E1E24?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-1E1E24?style=flat-square&logo=nextdotjs&logoColor=FFFFFF) ![Astro](https://img.shields.io/badge/Astro-1E1E24?style=flat-square&logo=astro&logoColor=BC52EE)
+![FastAPI](https://img.shields.io/badge/FastAPI-1E1E24?style=flat-square&logo=fastapi&logoColor=009688) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-1E1E24?style=flat-square&logo=rabbitmq&logoColor=FF6600)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E1E24?style=flat-square&logo=postgresql&logoColor=699ECA) ![MongoDB](https://img.shields.io/badge/MongoDB-1E1E24?style=flat-square&logo=mongodb&logoColor=47A248) ![Cassandra](https://img.shields.io/badge/Cassandra-1E1E24?style=flat-square&logo=apachecassandra&logoColor=1287B1) ![Redis](https://img.shields.io/badge/Redis-1E1E24?style=flat-square&logo=redis&logoColor=FF4438)
+![Docker](https://img.shields.io/badge/Docker-1E1E24?style=flat-square&logo=docker&logoColor=2496ED) ![Cloudflare](https://img.shields.io/badge/Cloudflare-1E1E24?style=flat-square&logo=cloudflare&logoColor=F38020) ![Git](https://img.shields.io/badge/Git-1E1E24?style=flat-square&logo=git&logoColor=F05032)
 
 ---
 
@@ -49,5 +56,5 @@ My portfolio, with a case study for each project.
 ### Contact
 
 [![Portfolio](https://img.shields.io/badge/azon.dev-92140C?style=flat-square&logoColor=FFF8F0)](https://azonportfolio.pages.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1E1E24?style=flat-square&logo=linkedin&logoColor=FFF8F0)](https://www.linkedin.com/in/diogo-oliveira-0b834226a)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1E1E24?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/diogo-oliveira-0b834226a)
 [![Email](https://img.shields.io/badge/Email-1E1E24?style=flat-square&logo=gmail&logoColor=FFF8F0)](mailto:diogoliveira1510@gmail.com)
