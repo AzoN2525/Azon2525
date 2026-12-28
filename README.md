@@ -15,10 +15,10 @@ Gosto de levar projetos pessoais até ao ponto em que parecem produtos a sério:
 
 ### Projetos
 
-**[bolha](https://azonportfolio.pages.dev/projetos/bolha/)** · `Next.js` `Cloudflare Workers` `PostgreSQL` `Better Auth`  
+**[bolha](https://azonportfolio.pages.dev/projetos/bolha/)** · `Next.js` `Cloudflare Workers` `Neon Postgres` `Better Auth`  
 A loja online de uma marca fictícia de refrigerantes, feita para ficar o mais perto possível de um produto real com custo zero. Contas com proteção contra ataques em várias camadas, páginas que não gastam CPU e uma avaliação de segurança feita por mim. Em curso.
 
-**[QuickDesk](https://quickdesk.online)** · `FastAPI` `RabbitMQ` `Docker` · [microsite](https://quickdesk-it-support-platform.github.io/microsite_repo.github.io/)  
+**[QuickDesk](https://azonportfolio.pages.dev/projetos/quickdesk/)** · `FastAPI` `RabbitMQ` `Docker` · [site](https://quickdesk.online) · [microsite](https://quickdesk-it-support-platform.github.io/microsite_repo.github.io/)  
 Plataforma de gestão de tickets de suporte de IT, do Projeto de Informática da licenciatura. APIs REST com controlo de acessos por perfis (RBAC), SQL e NoSQL e processamento assíncrono.
 
 **[Website da CloudSymbiosis](https://cloudsymwebsite.pages.dev/en/)** · `Astro` `Tailwind`  
@@ -40,8 +40,8 @@ O meu portfolio, com os casos de estudo de cada projeto.
 
 ![Python](https://img.shields.io/badge/Python-1E1E24?style=flat-square&logo=python&logoColor=FFD43B) ![Java](https://img.shields.io/badge/Java-1E1E24?style=flat-square&logo=openjdk&logoColor=ED8B00) ![TypeScript](https://img.shields.io/badge/TypeScript-1E1E24?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-1E1E24?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![React](https://img.shields.io/badge/React-1E1E24?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-1E1E24?style=flat-square&logo=nextdotjs&logoColor=FFFFFF) ![Astro](https://img.shields.io/badge/Astro-1E1E24?style=flat-square&logo=astro&logoColor=BC52EE)
-![FastAPI](https://img.shields.io/badge/FastAPI-1E1E24?style=flat-square&logo=fastapi&logoColor=009688) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-1E1E24?style=flat-square&logo=rabbitmq&logoColor=FF6600)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E1E24?style=flat-square&logo=postgresql&logoColor=699ECA) ![MongoDB](https://img.shields.io/badge/MongoDB-1E1E24?style=flat-square&logo=mongodb&logoColor=47A248) ![Cassandra](https://img.shields.io/badge/Cassandra-1E1E24?style=flat-square&logo=apachecassandra&logoColor=1287B1) ![Redis](https://img.shields.io/badge/Redis-1E1E24?style=flat-square&logo=redis&logoColor=FF4438)
+![FastAPI](https://img.shields.io/badge/FastAPI-1E1E24?style=flat-square&logo=fastapi&logoColor=009688) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-1E1E24?style=flat-square&logo=rabbitmq&logoColor=FF6600) ![Better Auth](https://img.shields.io/badge/Better%20Auth-1E1E24?style=flat-square&logo=betterauth&logoColor=FFFFFF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E1E24?style=flat-square&logo=postgresql&logoColor=699ECA) ![Neon](https://img.shields.io/badge/Neon-1E1E24?style=flat-square&logo=neon&logoColor=00E599) ![MongoDB](https://img.shields.io/badge/MongoDB-1E1E24?style=flat-square&logo=mongodb&logoColor=47A248) ![Cassandra](https://img.shields.io/badge/Cassandra-1E1E24?style=flat-square&logo=apachecassandra&logoColor=1287B1) ![Redis](https://img.shields.io/badge/Redis-1E1E24?style=flat-square&logo=redis&logoColor=FF4438)
 ![Docker](https://img.shields.io/badge/Docker-1E1E24?style=flat-square&logo=docker&logoColor=2496ED) ![Cloudflare](https://img.shields.io/badge/Cloudflare-1E1E24?style=flat-square&logo=cloudflare&logoColor=F38020) ![Git](https://img.shields.io/badge/Git-1E1E24?style=flat-square&logo=git&logoColor=F05032)
 
 ---
