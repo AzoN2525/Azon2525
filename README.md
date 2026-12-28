@@ -3,6 +3,8 @@
   <img src="assets/banner-light.png" alt="azon. — developer full-stack em Viseu, Portugal" width="100%">
 </picture>
 
+<sub>**Português** · [English](README.en.md)</sub>
+
 ### Olá, sou o Diogo.
 
 Developer full-stack em Viseu. Quase toda a gente me trata por **azon**. Licenciei-me em Engenharia Informática na Universidade de Aveiro e estou a estagiar na **CloudSymbiosis**, uma empresa de IT Consulting.
