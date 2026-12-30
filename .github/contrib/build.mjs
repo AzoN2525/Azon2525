@@ -65,6 +65,10 @@ function svg(lang, dark) {
   const legend = levels.map((l, i) =>
     `<rect x="${legendX + i * PITCH}" y="${legendY - 10}" width="${CELL}" height="${CELL}" rx="2.5" ${cell(l)}/>`).join('');
   const today = new Date().toISOString().slice(0, 10);
+  // the period the API answered with: a rolling year that ends today
+  const days = cal.weeks.flatMap((w) => w.contributionDays);
+  const day = (iso) => `${+iso.slice(8, 10)} ${t.months[+iso.slice(5, 7) - 1]} ${iso.slice(0, 4)}`;
+  const period = `${day(days[0].date)} – ${day(days.at(-1).date)}`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${fmt(cal.totalContributions, lang)} ${t.label}">
 <style>
@@ -82,7 +86,7 @@ text { font-family: M, ui-monospace, monospace; fill: ${fg}; }
 <text x="44" y="186" class="l">${t.label}</text>
 ${months.join('\n')}
 ${cells.join('\n')}
-<text x="${GX}" y="${legendY}" class="s">${t.updated} ${today}</text>
+<text x="${GX}" y="${legendY}" class="s">${period} · ${t.updated} ${today}</text>
 <text x="${legendX - 10}" y="${legendY}" class="s" text-anchor="end">${t.less}</text>
 ${legend}
 <text x="${legendX + levels.length * PITCH + 6}" y="${legendY}" class="s">${t.more}</text>
