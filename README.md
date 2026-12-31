@@ -3,7 +3,7 @@
   <img src="assets/banner-light-en.png" alt="azon. — full-stack developer in Viseu, Portugal" width="100%">
 </picture>
 
-<sub>[Português](README.md) · **English**</sub>
+<sub>[Português](README.pt.md) · **English**</sub>
 
 ### Hi, I'm Diogo.
 
